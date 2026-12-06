@@ -1,0 +1,27 @@
+
+# Environment and secrets
+.env
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated audio and downloads
+audio/
+downloads/
+downloades/
+*.wav
+*.mp3
+*.webm
+
+# Vector database
+vector_db/
+
+# IDE
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
